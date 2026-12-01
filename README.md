@@ -1,6 +1,7 @@
 # bibleaquifer.github.io (retired)
 
 > **This site has moved.** The Aquifer Catalog is now at **https://catalog.aquifer.bible**.
+> **This site is now archived.** 
 
 `bibleaquifer.github.io` now only redirects to https://catalog.aquifer.bible. It was retired on December 1, 2026.
 
